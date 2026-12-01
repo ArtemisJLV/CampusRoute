@@ -78,6 +78,7 @@ Android：开启 **USB 调试**，连接后允许电脑调试。配套 APK 位�
 
 - [使用手册](docs/usage.md)：完整菜单、路线收藏、波动参数、数据保存与常见问题。
 - [iPhone 安装说明](docs/iphone.md)／[Android 安装说明](docs/android.md)：环境准备、升级、修复与 APK 构建。
+- [iPhone 运动数据兼容性](docs/motion-data.md)：海拔、步数和步频的接口能力，以及同济体锻官方权限说明。
 - [开发指南](docs/development.md)：源码安装、测试与构建；每个版本的变化见 [Releases](https://github.com/ArtemisJLV/CampusRoute/releases)。
 
 设置与路线收藏保存在本地，程序没有遥测和数据上传功能；地图底图使用 OpenStreetMap。设备和目标应用自行决定定位显示及距离统计，使用时请遵守相应应用的规则。[本地数据说明](docs/usage.md#本地数据与隐私)
